@@ -42,11 +42,12 @@ for n in range(rows):
 
 ## Sample Output
 Enter the number of rows: 5
-
+```text
     1 
    1 1 
   1 2 1 
  1 3 3 1 
 1 4 6 4 1
+```
 ## Result
 Thus, a Python program to generate Pascal's Triangle for the number of rows given by the user was written and executed successfully, and the output was verified.
